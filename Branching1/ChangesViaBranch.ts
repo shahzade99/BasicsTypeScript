@@ -9,6 +9,7 @@ console.log('To make changes in the current repo via new branch');
  * to rename: git branch -m oldBranchName newBranchName
  * to switch: git branch newBranchName
  * Now, make changes INSIDE the folder 
- * git add, commit and push to newBranch
- * then git merge master   
+ * git add, commit and push to newBranch: git push -u origin NewBranch
+ * then create pull request for newBranch master v/s v77
+ * then approve and submit the pull request.   
  */
